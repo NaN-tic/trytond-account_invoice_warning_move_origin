@@ -31,3 +31,7 @@ msgid "Stock Moves \"%(moves)s\" of invoice \"%(invoice)s\" doesn't finished sta
 msgstr ""
 "Los movimientos de estoc \"%(moves)s\" de la factura \"%(invoice)s\" no "
 "estan en estado finalizado."
+
+msgctxt "selection:account.invoice.line,stock_move_state:"
+msgid "Cancelled"
+msgstr "Cancelado"
